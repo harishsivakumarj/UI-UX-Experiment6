@@ -1,6 +1,6 @@
 # UI-UX-Experiment6
-# NAME: RITHIK V
-# REG NO: 212223230171
+# NAME: S Harish
+# REG NO: 212223040062
 ## Aim:
 To complete the Combined Scenarois.
 
